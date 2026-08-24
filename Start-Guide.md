@@ -1,0 +1,12 @@
+##requirments 
+-a
+-b
+-c
+##installation
+-a
+-b
+-c
+##Troubleshooting 
+-a
+-b
+-c
